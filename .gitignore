@@ -1,0 +1,30 @@
+# Large local archives and source notes
+atec_rl_b2w.zip
+*.docx
+*.pdf
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Isaac Lab / Hydra / training outputs
+outputs/
+logs/
+wandb/
+runs/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
